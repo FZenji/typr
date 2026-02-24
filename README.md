@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Typr
 
-## Getting Started
+**Real-time multiplayer type racing — right in your browser.**
 
-First, run the development server:
+Typr is a sleek, peer-to-peer typing game where you race against friends, bots, or yourself. No accounts, no servers, no fees. Just fast fingers and clean code.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Multiplayer via WebRTC** — One player hosts the room; others join via a short room code. All game data flows directly between browsers using PeerJS. Zero server costs.
+- **Solo & Bot Modes** — Practice on your own or race against AI opponents with difficulty-scaled WPM targets.
+- **Three Difficulty Levels**
+  - **Easy** — lowercase text, no punctuation
+  - **Medium** — mixed case, moderate punctuation
+  - **Hard** — full punctuation, numbers, symbols, and complex vocabulary
+- **Live Leaderboard** — See real-time progress bars during the race and a ranked results screen with WPM, accuracy, time, and keystroke stats.
+- **Practice / Redo** — In solo mode, replay the exact same passage to improve your time.
+- **Keyboard Shortcuts** — Full keyboard-driven workflow: `Ctrl+Enter` to start, `Tab` to ready up, `R` to redo, `N` for new game, `?` for help.
+- **Mobile Friendly** — Responsive layout with touch-friendly inputs and auto-focus for on-screen keyboards.
+- **SEO Optimised** — Schema.org JSON-LD (`WebApplication` + `VideoGame`), Open Graph, Twitter cards, and semantic HTML.
+- **Dark Theme** — Professional black aesthetic with cyan accents, glassmorphism cards, and smooth animations.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 16 (App Router, React 19) |
+| Language | TypeScript |
+| State | Zustand |
+| Networking | PeerJS (WebRTC) |
+| Animations | Framer Motion |
+| Styling | Vanilla CSS custom properties |
+| Deployment | Vercel |
 
-## Learn More
+## Keyboard Shortcuts
 
-To learn more about Next.js, take a look at the following resources:
+| Key | Context | Action |
+|-----|---------|--------|
+| `Ctrl + Enter` | Lobby (host) | Start game |
+| `Tab` | Lobby | Toggle ready |
+| `Escape` | Any | Leave room / go home |
+| `R` | Results (solo) | Redo same text |
+| `N` | Results | New game |
+| `?` | Any | Show shortcut help |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Credits
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed by **Henry Tolenaar**
